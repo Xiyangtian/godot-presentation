@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Godot 4.4 3D 游戏制作课程介绍</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        
+        <!-- 左侧导航栏 -->
+        <div class="sidebar-nav">
+            <div class="nav-title">导航</div>
+            <ul class="nav-list">
+                <li class="nav-item" data-slide="0">封面</li>
+                <li class="nav-item" data-slide="1">目录</li>
+                <li class="nav-item" data-slide="2">Godot引擎介绍 (1/3)</li>
+                <li class="nav-item" data-slide="3">Godot引擎介绍 (2/3)</li>
+                <li class="nav-item" data-slide="4">Godot引擎介绍 (3/3)</li>
+                <li class="nav-item" data-slide="5">为什么选择Godot 4.4 (1/3)</li>
+                <li class="nav-item" data-slide="6">为什么选择Godot 4.4 (2/3)</li>
+                <li class="nav-item" data-slide="7">为什么选择Godot 4.4 (3/3)</li>
+                <li class="nav-item" data-slide="8">课程内容概览 (1/3)</li>
+                <li class="nav-item" data-slide="9">课程内容概览 (2/3)</li>
+                <li class="nav-item" data-slide="10">课程内容概览 (3/3)</li>
+                <li class="nav-item" data-slide="11">上课流程安排</li>
+                <li class="nav-item" data-slide="12">准备工作 (1/3)</li>
+                <li class="nav-item" data-slide="13">准备工作 (2/3)</li>
+                <li class="nav-item" data-slide="14">准备工作 (3/3)</li>
+                <li class="nav-item" data-slide="15">试玩环节 (1/2)</li>
+                <li class="nav-item" data-slide="16">试玩环节 (2/2)</li>
+                <li class="nav-item" data-slide="17">开始学习之旅 (1/2)</li>
+                <li class="nav-item" data-slide="18">开始学习之旅 (2/2)</li>
+                <li class="nav-item" data-slide="19">结语</li>
+                <li class="nav-item" data-slide="20">常见问题解答</li>
+            </ul>
+        </div>
+        
+        <div class="slide" id="slide-0">
+            <div class="title-slide">
+                <h1>Godot 4.4 3D 游戏制作课程介绍</h1>
+                <div class="subtitle">点击开始</div>
+            </div>
+        </div>
+        
+        <!-- 目录 -->
+        <div class="slide" id="slide-1" data-reveal-all>
+            <div class="content-slide">
+                <h2>目录</h2>
+                <ul class="content-list">
+                    <li class="content-item">1. Godot引擎介绍</li>
+                    <li class="content-item">2. 为什么选择Godot 4.4</li>
+                    <li class="content-item">3. 课程内容概览</li>
+                    <li class="content-item">4. 上课流程安排</li>
+                    <li class="content-item">5. 准备工作</li>
+                    <li class="content-item">6. 试玩环节</li>
+                    <li class="content-item">7. 开始学习之旅</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- 1. Godot引擎介绍 - 第1页 -->
+        <div class="slide" id="slide-2" data-reveal-all>
+            <div class="content-slide">
+                <h2>1. Godot引擎介绍</h2>
+                <div class="section-title">什么是Godot？</div>
+                <ul class="content-list">
+                    <li class="content-item"><strong>开源免费</strong>的2D/3D游戏引擎</li>
+                    <li class="content-item">由游戏开发者社区共同维护和发展</li>
+                    <li class="content-item">支持多平台导出：Windows、macOS、Linux、Web、移动端等</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- 1. Godot引擎介绍 - 第2页 -->
+        <div class="slide" id="slide-3" data-reveal-all>
+            <div class="content-slide">
+                <h2>1. Godot引擎介绍</h2>
+                <div class="section-title">Godot的特点</div>
+                <ul class="content-list">
+                    <li class="content-item"><strong>轻量级</strong>：下载包仅几十MB，启动速度快</li>
+                    <li class="content-item"><strong>节点树系统</strong>：直观的场景组织方式</li>
+                    <li class="content-item"><strong>GDScript语言</strong>：类似Python，易于学习</li>
+                    <li class="content-item"><strong>可视化编辑</strong>：强大的Inspector面板和场景编辑器</li>
+                    <li class="content-item"><strong>跨平台</strong>：一次开发，多平台运行</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- 1. Godot引擎介绍 - 第3页 -->
+        <div class="slide" id="slide-4" data-reveal-all>
+            <div class="content-slide">
+                <h2>1. Godot引擎介绍</h2>
+                <div class="section-title">适合人群</div>
+                <ul class="content-list">
+                    <li class="content-item">游戏开发初学者</li>
+                    <li class="content-item">有一定编程基础（Scratch/Python）的学生</li>
+                    <li class="content-item">想要快速制作游戏原型的开发者</li>
+                    <li class="content-item">教育工作者和学生</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- 2. 为什么选择Godot 4.4 - 第1页 -->
+        <div class="slide" id="slide-5" data-reveal-all>
+            <div class="content-slide">
+                <h2>2. 为什么选择Godot 4.4</h2>
+                <div class="section-title">稳定性与兼容性</div>
+                <ul class="content-list">
+                    <li class="content-item"><strong>成熟稳定</strong>：4.4是经过充分测试的稳定版本</li>
+                    <li class="content-item"><strong>教程丰富</strong>：已有大量学习资源和教程</li>
+                    <li class="content-item"><strong>社区支持</strong>：问题解决方案 readily available</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- 2. 为什么选择Godot 4.4 - 第2页 -->
+        <div class="slide" id="slide-6" data-reveal-all>
+            <div class="content-slide">
+                <h2>2. 为什么选择Godot 4.4</h2>
+                <div class="section-title">学习优势</div>
+                <ul class="content-list">
+                    <li class="content-item"><strong>版本一致性</strong>：确保所有学生使用相同版本，减少环境差异</li>
+                    <li class="content-item"><strong>教学适配</strong>：课程内容基于4.4特性设计</li>
+                    <li class="content-item"><strong>平滑过渡</strong>：掌握4.4后可轻松升级到更新版本</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- 2. 为什么选择Godot 4.4 - 第3页 -->
+        <div class="slide" id="slide-7" data-reveal-all>
+            <div class="content-slide">
+                <h2>2. 为什么选择Godot 4.4</h2>
+                <div class="section-title">4.4版本亮点</div>
+                <ul class="content-list">
+                    <li class="content-item">改进的物理引擎</li>
+                    <li class="content-item">更好的渲染管线</li>
+                    <li class="content-item">优化的脚本系统</li>
+                    <li class="content-item">增强的导入/导出功能</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- 3. 课程内容概览 - 第1页 -->
+        <div class="slide" id="slide-8" data-reveal-all>
+            <div class="content-slide">
+                <h2>3. 课程内容概览</h2>
+                <div class="section-title">课程目标</div>
+                <ul class="content-list">
+                    <li class="content-item">理解3D游戏开发的基本概念</li>
+                    <li class="content-item">掌握Godot 4.4的核心功能</li>
+                    <li class="content-item">完成可运行的3D游戏项目</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- 3. 课程内容概览 - 第2页 -->
+        <div class="slide" id="slide-9">
+            <div class="content-slide">
+                <h2>3. 课程内容概览</h2>
+                <div class="section-title">课程结构</div>
+                <div class="content-section">
+                    <div class="subsection-title" data-reveal>第一阶段：核心知识学习</div>
+                    <ul class="content-list">
+                        <li class="content-item" data-reveal><strong>冒险游戏</strong></li>
+                        <li class="content-item" data-reveal>基于基础项目进行任务驱动学习</li>
+                        <li class="content-item" data-reveal>掌握Godot核心概念与操作</li>
+                    </ul>
+                </div>
+                <div class="content-section">
+                    <div class="subsection-title" data-reveal>第二阶段：创作与扩展</div>
+                    <ul class="content-list">
+                        <li class="content-item" data-reveal><strong>主题创作</strong></li>
+                        <li class="content-item" data-reveal>基于基础项目进行创作驱动开发</li>
+                        <li class="content-item" data-reveal>在定制化AI助手的帮助下，实现个性化游戏功能</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 3. 课程内容概览 - 第3页 -->
+        <div class="slide" id="slide-10" data-reveal-all>
+            <div class="content-slide">
+                <h2>3. 课程内容概览</h2>
+                <div class="section-title">学习成果</div>
+                <ul class="content-list">
+                    <li class="content-item">完成3D游戏项目</li>
+                    <li class="content-item">具备阅读和修改游戏代码的能力</li>
+                    <li class="content-item">建立面对3D游戏项目的信心</li>
+                    <li class="content-item">掌握游戏开发的基本流程和方法</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- 4. 上课流程安排 -->
+        <div class="slide" id="slide-11">
+            <div class="content-slide">
+                <h2>4. 上课流程安排</h2>
+                <div class="section-title">每节课时间分配</div>
+                <div class="content-section">
+                    <div class="time-block" data-reveal>
+                        <div class="time-title">前半节课：任务式学习</div>
+                        <ul class="content-list">
+                            <li class="content-item">按照任务清单完成练习</li>
+                            <li class="content-item">熟悉核心概念和原理</li>
+                            <li class="content-item">演示关键操作步骤</li>
+                        </ul>
+                    </div>
+                    <div class="time-block" data-reveal>
+                        <div class="time-title">后半节课：学生探索</div>
+                        <ul class="content-list">
+                            <li class="content-item">在项目中补充、尝试自己的想法</li>
+                            <li class="content-item">与AI助手合作，进行探索和实验</li>
+                            <li class="content-item">教师巡回指导与答疑</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 5. 准备工作 - 第1页 -->
+        <div class="slide" id="slide-12" data-reveal-all>
+            <div class="content-slide">
+                <h2>5. 准备工作</h2>
+                <div class="section-title">下载Godot 4.4</div>
+                <div class="content-section">
+                    <div class="subsection-title">方式一：自行下载（推荐）</div>
+                    <ol class="content-list">
+                        <li class="content-item">访问Godot官网：https://godothub.com/</li>
+                        <li class="content-item">点击"Download"下载页面</li>
+                        <li class="content-item">找到"Godot 4.4"版本</li>
+                        <li class="content-item">选择适合您操作系统的版本：
+                            <ul>
+                                <li>Windows：标准版本或C#版本</li>
+                                <li>macOS：通用二进制版本</li>
+                                <li>Linux：标准64位版本</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 5. 准备工作 - 第2页 -->
+        <div class="slide" id="slide-13" data-reveal-all>
+            <div class="content-slide">
+                <h2>5. 准备工作</h2>
+                <div class="section-title">下载Godot 4.4（续）</div>
+                <div class="content-section">
+                    <div class="subsection-title">方式二：教师提供</div>
+                    <ol class="content-list">
+                        <li class="content-item">接收教师发送的Godot 4.4安装包</li>
+                        <li class="content-item">根据操作系统选择对应版本</li>
+                        <li class="content-item">按照教师指导进行安装</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 5. 准备工作 - 第3页 -->
+        <div class="slide" id="slide-14">
+            <div class="content-slide">
+                <h2>5. 准备工作</h2>
+                <div class="section-title">安装Web导出模板</div>
+                <ol class="content-list">
+                    <li class="content-item" data-reveal>打开Godot引擎</li>
+                    <li class="content-item" data-reveal>点击顶部菜单"编辑"→"编辑器设置"</li>
+                    <li class="content-item" data-reveal>在左侧选择"导出"</li>
+                    <li class="content-item" data-reveal>找到"Web"选项卡</li>
+                    <li class="content-item" data-reveal>点击"下载"按钮获取Web导出模板</li>
+                    <li class="content-item" data-reveal>或使用教师提供的预下载模板</li>
+                </ol>
+                <div class="subsection-title" data-reveal>验证安装</div>
+                <ol class="content-list">
+                    <li class="content-item" data-reveal>启动Godot 4.4</li>
+                    <li class="content-item" data-reveal>创建新项目测试基本功能</li>
+                    <li class="content-item" data-reveal>确认Web导出模板已正确安装</li>
+                    <li class="content-item" data-reveal>准备导入教师提供的项目文件</li>
+                </ol>
+            </div>
+        </div>
+        
+        <!-- 6. 试玩环节 - 第1页 -->
+        <div class="slide" id="slide-15">
+            <div class="content-slide">
+                <h2>6. 试玩环节</h2>
+                <div class="section-title">导入试玩项目</div>
+                <ol class="content-list">
+                    <li class="content-item" data-reveal>启动Godot 4.4</li>
+                    <li class="content-item" data-reveal>点击"导入"按钮</li>
+                    <li class="content-item" data-reveal>选择教师提供的"试玩项目"文件夹</li>
+                    <li class="content-item" data-reveal>等待项目导入完成</li>
+                    <li class="content-item" data-reveal>点击"运行"按钮（或按F5）开始试玩</li>
+                </ol>
+            </div>
+        </div>
+        
+        <!-- 6. 试玩环节 - 第2页 -->
+        <div class="slide" id="slide-16">
+            <div class="content-slide">
+                <h2>6. 试玩环节</h2>
+                <div class="section-title">试玩探索</div>
+                <div class="content-section">
+                    <div class="subsection-title" data-reveal>试玩时间：15分钟</div>
+                    <div class="subsection-title" data-reveal>探索任务</div>
+                    <ul class="content-list">
+                        <li class="content-item" data-reveal>尝试角色移动和跳跃</li>
+                        <li class="content-item" data-reveal>测试相机控制</li>
+                        <li class="content-item" data-reveal>观察游戏中的交互元素</li>
+                        <li class="content-item" data-reveal>尝试不同的游戏功能</li>
+                        <li class="content-item" data-reveal>记录你发现的游戏特性</li>
+                    </ul>
+                </div>
+                <div class="content-section">
+                    <div class="subsection-title" data-reveal>讨论环节</div>
+                    <p class="content-item" data-reveal>试玩结束后，请分享：</p>
+                    <ul class="content-list">
+                        <li class="content-item" data-reveal>你发现了哪些游戏功能？</li>
+                        <li class="content-item" data-reveal>最喜欢的游戏特性是什么？</li>
+                        <li class="content-item" data-reveal>有哪些功能你想了解如何实现？</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 7. 开始学习之旅 - 第1页 -->
+        <div class="slide" id="slide-17">
+            <div class="content-slide">
+                <h2>7. 开始学习之旅</h2>
+                <div class="section-title">导入初始项目</div>
+                <ol class="content-list">
+                    <li class="content-item" data-reveal>在Godot中点击"项目"→"打开"</li>
+                    <li class="content-item" data-reveal>选择教师提供的"初始项目"文件夹</li>
+                    <li class="content-item" data-reveal>确认项目加载成功</li>
+                </ol>
+            </div>
+        </div>
+        
+        <!-- 7. 开始学习之旅 - 第2页 -->
+        <div class="slide" id="slide-18">
+            <div class="content-slide">
+                <h2>7. 开始学习之旅</h2>
+                <div class="section-title">学习资源</div>
+                <ul class="content-list">
+                    <li class="content-item" data-reveal><strong>任务清单</strong>：每节课的详细步骤指导</li>
+                    <li class="content-item" data-reveal><strong>参考脚本</strong>：遇到困难时的参考代码</li>
+                    <li class="content-item" data-reveal><strong>在线文档</strong>：Godot官方文档和教程</li>
+                    <li class="content-item" data-reveal><strong>教师指导</strong>：课堂上的个性化辅导</li>
+                </ul>
+                <div class="subsection-title" data-reveal>学习建议</div>
+                <ul class="content-list">
+                    <li class="content-item" data-reveal><strong>动手实践</strong>：多尝试、多实验</li>
+                    <li class="content-item" data-reveal><strong>记录问题</strong>：及时记录遇到的问题</li>
+                    <li class="content-item" data-reveal><strong>交流讨论</strong>：与同学分享学习心得</li>
+                    <li class="content-item" data-reveal><strong>循序渐进</strong>：按照任务清单逐步完成</li>
+                </ul>
+                <div class="subsection-title" data-reveal>今日学习目标</div>
+                <ul class="content-list">
+                    <li class="content-item" data-reveal>了解Godot 4.4的基本界面和操作</li>
+                    <li class="content-item" data-reveal>完成第一个游戏功能的实现</li>
+                    <li class="content-item" data-reveal>建立对3D游戏开发的初步认识</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- 结语 -->
+        <div class="slide" id="slide-19" data-reveal-all>
+            <div class="content-slide">
+                <h2>结语</h2>
+                <div class="section-title">期待与展望</div>
+                <p class="content-item">通过这5天的学习，你将：</p>
+                <ul class="content-list">
+                    <li class="content-item">掌握Godot 4.4的核心功能</li>
+                    <li class="content-item">完成两个完整的3D游戏项目</li>
+                    <li class="content-item">建立游戏开发的信心和能力</li>
+                    <li class="content-item">为未来的游戏创作之旅奠定基础</li>
+                </ul>
+                <div class="section-title">记住</div>
+                <p class="content-item">游戏开发是一项创造性的技能，需要不断练习和探索。不要害怕犯错，每个错误都是学习的机会。让我们一起开始这段激动人心的游戏开发之旅吧！</p>
+            </div>
+        </div>
+        
+        <!-- 附录：常见问题解答 -->
+        <div class="slide" id="slide-20" data-reveal-all>
+            <div class="content-slide">
+                <h2>附录：常见问题解答</h2>
+                <div class="faq-section">
+                    <div class="faq-item">
+                        <div class="faq-question">Q: Godot与其他游戏引擎相比有什么优势？</div>
+                        <div class="faq-answer">A: Godot完全免费开源，轻量级易学习，特别适合独立开发者和教育用途。</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Q: 没有编程基础能学会吗？</div>
+                        <div class="faq-answer">A: 可以！GDScript语法简单，类似Python，课程也是从基础开始，适合初学者。</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Q: 课程结束后可以继续使用Godot吗？</div>
+                        <div class="faq-answer">A: 当然可以！Godot是免费软件，你可以继续用它开发自己的游戏项目。</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Q: 遇到技术问题怎么办？</div>
+                        <div class="faq-answer">A: 课堂上有教师指导，也可以查阅Godot官方文档和社区论坛。</div>
+                    </div>
+                </div>
+                <div class="footer">祝学习愉快！</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="navigation">
+        <button id="prev-btn" class="nav-btn">上一页</button>
+        <span id="page-counter">1 / 21</span>
+        <button id="next-btn" class="nav-btn">下一页</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
