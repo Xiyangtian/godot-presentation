@@ -226,10 +226,13 @@ document.addEventListener('DOMContentLoaded', function() {
     function handleKeyPress(event) {
         switch (event.key) {
             case 'ArrowRight':
-            case ' ':
             case 'PageDown':
                 event.preventDefault();
-                goToNextSlide();
+                goToNextSlideDirect();  // 修改为直接跳转到下一页
+                break;
+            case ' ':
+                event.preventDefault();
+                goToNextSlide();      // 空格键保持原有逻辑，逐步显示内容
                 break;
             case 'ArrowLeft':
             case 'PageUp':
